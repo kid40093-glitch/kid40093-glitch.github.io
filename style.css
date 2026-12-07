@@ -68,3 +68,197 @@ input,select{width:100%;padding:13px 14px;border:1px solid var(--line);border-ra
  .side .grow{display:none}
  .main{padding:20px 16px}
 }
+/* STUDENT HUB HOMEPAGE ENHANCEMENTS */
+
+/* Smooth page experience */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Modern header */
+header.top {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 18px rgba(18, 48, 79, 0.04);
+}
+
+.nav {
+  gap: 16px;
+}
+
+/* Logo improvements */
+.logo-mark {
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.logo:hover .logo-mark {
+  transform: translateY(-2px);
+  background: #fbf5e9;
+}
+
+/* Hero section */
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero .wrap {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  max-width: 780px;
+}
+
+.hero .lead {
+  line-height: 1.8;
+}
+
+/* Buttons */
+.btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(18, 48, 79, 0.12);
+}
+
+.btn.gold:hover {
+  background: #e8cda0;
+}
+
+/* Feature cards */
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #d8c29c;
+  box-shadow: 0 14px 30px rgba(18, 48, 79, 0.08);
+}
+
+.card h3 {
+  line-height: 1.3;
+}
+
+/* Section spacing */
+section {
+  scroll-margin-top: 90px;
+}
+
+section h2 {
+  max-width: 700px;
+}
+
+/* Membership section */
+.price {
+  line-height: 1.1;
+}
+
+/* FAQ */
+.faq summary {
+  transition: color 0.2s ease;
+}
+
+.faq summary:hover {
+  color: var(--gold);
+}
+
+/* Footer */
+footer a {
+  transition: color 0.2s ease;
+}
+
+footer a:hover {
+  color: var(--gold-light);
+}
+
+/* Mobile homepage improvements */
+@media (max-width: 600px) {
+  .wrap {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .nav {
+    height: 64px;
+  }
+
+  .logo {
+    gap: 8px;
+  }
+
+  .logo-mark {
+    width: 38px;
+    height: 38px;
+    font-size: 19px;
+  }
+
+  .logo-text {
+    font-size: 19px;
+  }
+
+  .logo-sub {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .hero {
+    padding: 44px 0 36px;
+  }
+
+  h1 {
+    font-size: clamp(36px, 11vw, 52px);
+    letter-spacing: -1.2px;
+  }
+
+  .lead {
+    font-size: 16px;
+  }
+
+  section {
+    padding: 42px 0;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 22px;
+  }
+
+  .btn {
+    padding: 13px 20px;
+    font-size: 15px;
+  }
+
+  .pills {
+    gap: 12px;
+    font-size: 13px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
