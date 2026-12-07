@@ -262,3 +262,257 @@ footer a:hover {
     animation-duration: 0.01ms !important;
   }
 }
+/* STUDENT HUB NEW HOMEPAGE DESIGN */
+
+.home-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.home-nav a:hover {
+  color: var(--gold);
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-content {
+  min-width: 0;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  background: #f1e9db;
+  border-radius: 24px;
+}
+
+.visual-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.visual-main {
+  text-align: center;
+  padding: 34px 20px;
+}
+
+.visual-icon {
+  font-size: 54px;
+  margin-bottom: 14px;
+}
+
+.visual-card h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.visual-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.visual-small {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.visual-small > span {
+  font-size: 28px;
+}
+
+.visual-small strong {
+  display: block;
+  margin-bottom: 3px;
+}
+
+.section-heading {
+  max-width: 700px;
+  margin-bottom: 30px;
+}
+
+.feature-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.step-card {
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+}
+
+.step-number {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: var(--gold);
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.step-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.step-card p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.membership-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.membership-card {
+  max-width: 480px;
+}
+
+.membership-label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.membership-description {
+  color: var(--muted);
+  margin: 14px 0;
+}
+
+.membership-list {
+  list-style: none;
+  margin: 20px 0;
+  line-height: 2;
+  font-size: 15px;
+}
+
+.membership-card .btn {
+  width: 100%;
+  text-align: center;
+}
+
+.faq .wrap {
+  max-width: 800px;
+}
+
+.final-cta {
+  background: var(--navy);
+  color: #fff;
+  text-align: center;
+  padding: 70px 0;
+}
+
+.final-cta h2 {
+  margin: 12px auto 18px;
+}
+
+.final-cta p {
+  color: #cbd5e1;
+  margin-bottom: 26px;
+}
+
+.footer-logo {
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.footer-message {
+  margin: 14px 0 24px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 24px 0;
+  font-size: 14px;
+}
+
+/* Responsive homepage */
+@media (max-width: 850px) {
+  .home-nav {
+    display: none;
+  }
+
+  .hero-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .hero-visual {
+    max-width: 520px;
+  }
+
+  .membership-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .membership-card {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-visual {
+    padding: 12px;
+  }
+
+  .visual-main {
+    padding: 26px 16px;
+  }
+
+  .final-cta {
+    padding: 50px 0;
+  }
+
+  .footer-links {
+    gap: 16px;
+  }
+}
